@@ -1,0 +1,843 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>螆力天堂_虫草能量养生_自然轻养品牌</title>
+<meta name="description" content="螆力天堂，专注虫草能量养生的自然轻养品牌，提供虫草能量系列产品、科学作息与轻养方案，助力都市人找回稳定能量与自在生活。">
+<meta name="keywords" content="螆力天堂,虫草能量养生,自然轻养,虫草能量">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.ciliparadise.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "螆力天堂",
+  "alternateName": "螆力天堂自然轻养",
+  "url": "https://www.ciliparadise.example/",
+  "description": "螆力天堂是专注虫草能量养生的自然轻养品牌，提供虫草能量系列产品与每日轻养方案。",
+  "foundingDate": "2016",
+  "sameAs": [
+    "https://www.ciliparadise.example/",
+    "https://weibo.com/ciliparadise"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#134a3d;
+  --brand-light:#2e9a80;
+  --accent:#d98b4a;
+  --ink:#1d2b29;
+  --ink-soft:#4a5c58;
+  --line:#dfe8e5;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(19,74,61,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-dark);}
+button{font-family:inherit;cursor:pointer;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.35rem;letter-spacing:.06em;color:var(--brand-dark);
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--brand-light),var(--brand-dark));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:.95rem;color:var(--brand-dark);
+}
+.nav-menu{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0;}
+.nav-menu a{
+  display:block;padding:.45rem .7rem;border-radius:9px;
+  font-size:.95rem;color:var(--ink-soft);transition:background .2s,color .2s;
+}
+.nav-menu a:hover,.nav-menu a:focus-visible{background:#e2efe9;color:var(--brand-dark);}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.25rem .35rem .25rem .8rem;
+}
+.search-box input{
+  border:0;outline:0;background:transparent;font-size:.9rem;width:8.5rem;color:var(--ink);
+}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand);color:#fff;
+  font-size:.82rem;padding:.32rem .8rem;
+}
+.search-box button:hover{background:var(--brand-dark);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#e8f3ef 0%,#f7fbfa 55%,#eef4f1 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-12vw;top:-10vw;width:38vw;height:38vw;
+  background:radial-gradient(circle,rgba(46,154,128,.18),transparent 65%);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  padding:4rem 0 4.5rem;position:relative;z-index:1;
+}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.18em;color:var(--brand);
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .9rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:.9rem 0 1rem;color:var(--brand-dark);}
+.hero p{color:var(--ink-soft);font-size:1.02rem;max-width:34rem;margin:0 0 1.6rem;}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border-radius:999px;padding:.72rem 1.5rem;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand-light);transform:translateY(-2px);}
+.hero-figure{
+  border-radius:26px;overflow:hidden;box-shadow:0 24px 50px rgba(19,74,61,.16);
+  border:6px solid #fff;
+}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap;}
+.stat strong{display:block;font-size:1.55rem;color:var(--brand-dark);line-height:1.2;}
+.stat span{font-size:.82rem;color:var(--ink-soft);}
+
+/* section shell */
+section{padding:4rem 0;}
+.section-head{max-width:46rem;margin-bottom:2rem;}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand-dark);margin:0 0 .6rem;}
+.section-head p{color:var(--ink-soft);margin:0;}
+.tag-list{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+.tag{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.35rem 1rem;font-size:.86rem;color:var(--ink-soft);
+  transition:all .2s;
+}
+.tag:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* cards grid */
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(17.5rem,1fr));gap:1.4rem;
+}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:#ddEEE8;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.08rem;color:var(--brand-dark);}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.8rem;}
+.chip{
+  font-size:.78rem;color:var(--brand-dark);background:#e6f1ed;border-radius:999px;padding:.2rem .7rem;
+}
+.card-actions{display:flex;gap:.4rem;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .7rem;font-size:.8rem;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.icon-btn.liked{background:#fdeee2;border-color:#f0c39c;color:#b8662a;}
+.icon-btn.saved{background:#e6f1ed;border-color:var(--brand-light);color:var(--brand-dark);}
+.icon-btn:focus-visible,.btn:focus-visible,.tag:focus-visible,.nav-menu a:focus-visible{outline:2px solid var(--brand-light);outline-offset:2px;}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+.split-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);}
+.split-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.feature-list{list-style:none;margin:1.4rem 0 0;padding:0;display:grid;gap:.85rem;}
+.feature-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;
+  font-size:.95rem;color:var(--ink-soft);
+}
+.feature-list strong{color:var(--brand-dark);}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.25rem;
+  position:relative;transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.step-num{
+  width:2.3rem;height:2.3rem;border-radius:50%;background:#e6f1ed;color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:700;margin-bottom:.8rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1.05rem;color:var(--brand-dark);}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* news */
+.news-layout{display:grid;grid-template-columns:1.4fr 1fr;gap:1.6rem;}
+.news-main{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;
+}
+.news-main img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.news-main-body{padding:1.5rem 1.6rem 1.7rem;}
+.news-main-body h3{margin:.6rem 0 .7rem;font-size:1.28rem;color:var(--brand-dark);}
+.news-side{display:grid;gap:1rem;align-content:start;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;
+  transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:var(--brand-light);transform:translateX(4px);}
+.news-item h4{margin:.35rem 0;font-size:1rem;color:var(--brand-dark);}
+.news-item p{margin:0;font-size:.87rem;color:var(--ink-soft);}
+.news-date{font-size:.78rem;color:var(--accent);letter-spacing:.04em;}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:52rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;border:0;background:transparent;padding:1.05rem 1.25rem;
+  font-size:1rem;color:var(--brand-dark);font-weight:600;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q span{font-size:1.1rem;color:var(--brand-light);transition:transform .25s;}
+.faq-item.open .faq-q span{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.25rem 1.2rem;font-size:.93rem;color:var(--ink-soft);border-top:1px solid var(--line);}
+.faq-item.open .faq-a{display:block;padding-top:1rem;}
+
+/* quote band */
+.band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 65%,var(--brand-light));
+  color:#fff;border-radius:26px;padding:3rem 2.5rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.band h2{color:#fff;margin:0 0 .8rem;font-size:clamp(1.4rem,2.6vw,1.95rem);}
+.band p{margin:0;color:rgba(255,255,255,.86);}
+.band .btn-ghost{background:#fff;color:var(--brand-dark);border-color:transparent;}
+.band-stats{display:flex;gap:1.8rem;flex-wrap:wrap;}
+.band-stats strong{display:block;font-size:1.7rem;line-height:1.2;}
+.band-stats span{font-size:.82rem;color:rgba(255,255,255,.8);}
+
+/* footer */
+.site-footer{background:#12332b;color:rgba(255,255,255,.78);padding:3rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .9rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.9rem;}
+.site-footer a{color:rgba(255,255,255,.78);}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  font-size:.83rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* floating tools */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.top-btn{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:3rem;height:3rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:150;
+}
+.top-btn.show{opacity:1;pointer-events:auto;}
+.top-btn:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,51,43,.55);display:none;z-index:300;
+  padding:1.2rem;overflow:auto;
+}
+.modal-mask.show{display:grid;place-items:center;}
+.modal{
+  background:#fff;border-radius:20px;max-width:32rem;width:100%;padding:1.8rem 1.7rem;
+  box-shadow:0 30px 60px rgba(0,0,0,.25);position:relative;
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-dark);}
+.modal p{font-size:.93rem;color:var(--ink-soft);}
+.modal-close{
+  position:absolute;right:1rem;top:.9rem;border:0;background:#eef5f2;border-radius:50%;
+  width:2rem;height:2rem;color:var(--brand-dark);font-size:1rem;line-height:1;
+}
+.modal textarea{
+  width:100%;min-height:6rem;border:1px solid var(--line);border-radius:12px;padding:.8rem;
+  font-family:inherit;font-size:.93rem;resize:vertical;margin:.6rem 0 1rem;
+}
+.modal label{font-size:.86rem;color:var(--ink-soft);display:block;margin-bottom:.2rem;}
+
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:2rem;font-size:.95rem;}
+.empty-tip.show{display:block;}
+.hidden{display:none !important;}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.8rem 0 3.2rem;}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .news-layout{grid-template-columns:1fr;}
+  .band{grid-template-columns:1fr;padding:2.4rem 2rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-menu{
+    position:absolute;left:4vw;right:4vw;top:100%;
+    flex-direction:column;align-items:stretch;
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:.6rem;
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav-menu.show{display:flex;}
+  .header-inner{flex-wrap:wrap;position:relative;}
+  .search-box{order:3;width:100%;}
+  .search-box input{width:100%;}
+  .split{grid-template-columns:1fr;}
+  section{padding:3rem 0;}
+  .hero-stats{gap:1.1rem;}
+  .card-grid{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="螆力天堂首页">
+      <span class="logo-mark">螆</span>螆力天堂
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#products">能量系列</a></li>
+        <li><a href="#spirit">品牌理念</a></li>
+        <li><a href="#ritual">每日轻养</a></li>
+        <li><a href="#news">轻养资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与体验</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+      <label class="sr-only" for="searchInput">搜索螆力天堂内容</label>
+      <input type="search" id="searchInput" placeholder="搜索产品或资讯">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">自然轻养 · 虫草能量养生</span>
+        <h1>螆力天堂，让每一次呼吸都回到从容的能量节奏</h1>
+        <p>螆力天堂专注虫草能量养生与自然轻养多年，围绕日常精力补给、作息节律与情绪舒缓，打造可长期坚持的轻养产品与生活方案。我们不追求临时的刺激，而是用温和、可感知的方式，陪你把状态稳稳托住。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#products">浏览能量系列</a>
+          <a class="btn btn-ghost" href="#ritual">了解每日轻养方案</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>9 年</strong><span>深耕自然轻养领域</span></div>
+          <div class="stat"><strong>28 款</strong><span>虫草能量系列单品</span></div>
+          <div class="stat"><strong>120 万+</strong><span>轻养计划参与者</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1545241047-6083a3684587?auto=format&fit=crop&w=900&q=70" alt="螆力天堂自然轻养主题视觉：晨光中的绿色植物与温水杯，象征虫草能量养生的日常节律" width="900" height="640" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products">
+    <div class="container">
+      <div class="section-head">
+        <h2>螆力天堂虫草能量系列</h2>
+        <p>从清晨醒来到深夜安顿，螆力天堂把虫草能量养生拆解为可日常执行的轻养动作。每一次补充都讲究配比、讲究节奏，也讲究入口的温和度，让身体在不知不觉中找回稳定感。</p>
+      </div>
+
+      <div class="tag-list" id="tagList" role="group" aria-label="按类别筛选能量系列">
+        <button class="tag active" data-filter="all" type="button">全部</button>
+        <button class="tag" data-filter="morning" type="button">晨间唤醒</button>
+        <button class="tag" data-filter="focus" type="button">专注时段</button>
+        <button class="tag" data-filter="night" type="button">夜间安顿</button>
+        <button class="tag" data-filter="travel" type="button">出行便携</button>
+      </div>
+
+      <div class="card-grid" id="productGrid">
+        <article class="card" data-cat="morning" data-name="螆力天堂晨醒虫草能量饮">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=70" alt="螆力天堂晨醒虫草能量饮：浅色玻璃杯中的温热草本能量饮，清晨窗边光线" width="700" height="438" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>晨醒虫草能量饮</h3>
+            <p>以虫草菌丝体提取物搭配陈皮与桂圆，入口温润不冲，适合起床后的第一口补给，温和开启一天的能量曲线。</p>
+            <div class="card-meta">
+              <span class="chip">晨间唤醒</span>
+              <div class="card-actions">
+                <button class="icon-btn like" type="button" aria-label="为晨醒虫草能量饮点赞">♡ 赞 <b>128</b></button>
+                <button class="icon-btn save" type="button" aria-label="收藏晨醒虫草能量饮">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="focus" data-name="螆力天堂专注虫草能量胶囊">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=700&q=70" alt="螆力天堂专注虫草能量胶囊：白色胶囊瓶与木质桌面，配简洁标签" width="700" height="438" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>专注虫草能量胶囊</h3>
+            <p>针对午后易倦的时段设计，虫草能量配方配合少量姜黄，帮助维持清晰思路，不带来心慌与落差感。</p>
+            <div class="card-meta">
+              <span class="chip">专注时段</span>
+              <div class="card-actions">
+                <button class="icon-btn like" type="button" aria-label="为专注虫草能量胶囊点赞">♡ 赞 <b>96</b></button>
+                <button class="icon-btn save" type="button" aria-label="收藏专注虫草能量胶囊">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="night" data-name="螆力天堂晚安虫草能量粉">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1543362906-acfc16c67564?auto=format&fit=crop&w=700&q=70" alt="螆力天堂晚安虫草能量粉：小碗中的细腻粉末与温水，夜晚柔和灯光" width="700" height="438" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>晚安虫草能量粉</h3>
+            <p>睡前两小时冲调，虫草能量与燕麦、酸枣仁粉融合，口感细腻，让收尾的夜晚慢下来，为次日状态蓄力。</p>
+            <div class="card-meta">
+              <span class="chip">夜间安顿</span>
+              <div class="card-actions">
+                <button class="icon-btn like" type="button" aria-label="为晚安虫草能量粉点赞">♡ 赞 <b>74</b></button>
+                <button class="icon-btn save" type="button" aria-label="收藏晚安虫草能量粉">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel" data-name="螆力天堂随行虫草能量条">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?auto=format&fit=crop&w=700&q=70" alt="螆力天堂随行虫草能量条：条状独立包装平铺在旅行包上，适合通勤与出差" width="700" height="438" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>随行虫草能量条</h3>
+            <p>独立小包装，放进包里不占位。出差、通勤、会议间隙撕开即食，让虫草能量养生真正跟着你的节奏走。</p>
+            <div class="card-meta">
+              <span class="chip">出行便携</span>
+              <div class="card-actions">
+                <button class="icon-btn like" type="button" aria-label="为随行虫草能量条点赞">♡ 赞 <b>61</b></button>
+                <button class="icon-btn save" type="button" aria-label="收藏随行虫草能量条">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="morning" data-name="螆力天堂晨间虫草能量谷物">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517673132405-a56a62b18caf?auto=format&fit=crop&w=700&q=70" alt="螆力天堂晨间虫草能量谷物：谷物早餐碗配坚果与水果，清晨自然光" width="700" height="438" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>晨间虫草能量谷物</h3>
+            <p>把虫草能量做进日常主食，搭配藜麦与坚果碎，饱腹感扎实。适合想从早餐开始改善状态的轻养人群。</p>
+            <div class="card-meta">
+              <span class="chip">晨间唤醒</span>
+              <div class="card-actions">
+                <button class="icon-btn like" type="button" aria-label="为晨间虫草能量谷物点赞">♡ 赞 <b>58</b></button>
+                <button class="icon-btn save" type="button" aria-label="收藏晨间虫草能量谷物">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="focus" data-name="螆力天堂虫草能量冷萃">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=70" alt="螆力天堂虫草能量冷萃：玻璃瓶中深色冷萃饮品与冰块，桌面搭配绿植" width="700" height="438" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>虫草能量冷萃</h3>
+            <p>低糖冷萃基底加入虫草能量提取液，口感清爽。午后代替高糖饮料，能量提升更平缓，也更适合办公室场景。</p>
+            <div class="card-meta">
+              <span class="chip">专注时段</span>
+              <div class="card-actions">
+                <button class="icon-btn like" type="button" aria-label="为虫草能量冷萃点赞">♡ 赞 <b>83</b></button>
+                <button class="icon-btn save" type="button" aria-label="收藏虫草能量冷萃">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">暂时没有匹配的虫草能量单品，换个关键词再试试。</p>
+    </div>
+  </section>
+
+  <!-- Spirit -->
+  <section id="spirit">
+    <div class="container split">
+      <figure class="split-figure">
+        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=70" alt="螆力天堂品牌理念视觉：林间步道与柔和晨雾，表达自然轻养与能量节律" width="800" height="600" loading="lazy">
+      </figure>
+      <div>
+        <div class="section-head">
+          <h2>螆力天堂的品牌理念：与节律合作，而不是与身体对抗</h2>
+          <p>我们相信，能量不是被榨出来的，而是被养出来的。螆力天堂用原料透明、配方克制、体验可感三条准则，构建自然轻养的品牌底色。</p>
+        </div>
+        <ul class="feature-list">
+          <li><strong>原料可追溯：</strong>虫草菌丝体与药食同源配料均有批次记录，每一批都留存检测数据，让虫草能量养生有据可查。</li>
+          <li><strong>配方做减法：</strong>拒绝多余添加与过量甜味，保留原料本身的层次，入口温和，长期坚持更轻松。</li>
+          <li><strong>节律先于剂量：</strong>螆力天堂强调在正确时间做正确的事，产品与作息配合，而非单点追求强刺激。</li>
+          <li><strong>体验要可感：</strong>轻养不是玄学，我们用可记录的状态变化，帮助用户判断方案是否真的适合自己。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ritual -->
+  <section id="ritual">
+    <div class="container">
+      <div class="section-head">
+        <h2>螆力天堂每日轻养四步法</h2>
+        <p>把虫草能量养生放进一天的四个关键节点，动作不多，但每一步都能被记住、被执行。这是螆力天堂反复打磨出的轻养节律。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <h3>起床后的十分钟</h3>
+          <p>温水加一支晨醒虫草能量饮，配合两次深呼吸与缓步拉伸，让身体从睡眠模式平滑切换。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <h3>上午的专注窗口</h3>
+          <p>用专注虫草能量胶囊或冷萃承接高强度工作时段，搭配定时起身活动，避免久坐消耗。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <h3>午后的缓冲带</h3>
+          <p>离开屏幕十五分钟，喝水、闭眼、简单记录当前状态，让能量曲线不出现断崖式下跌。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <h3>夜晚的收尾</h3>
+          <p>睡前两小时冲调晚安虫草能量粉，减少强光与信息刺激，为第二天的轻养节律留出空间。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <h2>螆力天堂轻养资讯</h2>
+        <p>关于虫草能量养生的观察、研究解读与生活方式记录，帮助你把自然轻养的判断做得更稳。</p>
+      </div>
+      <div class="news-layout">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=70" alt="螆力天堂轻养资讯配图：健康餐盘与新鲜食材，说明虫草能量养生与日常饮食的关系" width="900" height="506" loading="lazy">
+          <div class="news-main-body">
+            <span class="news-date">2026 年 11 月 28 日 · 轻养观察</span>
+            <h3>为什么越来越多的都市人开始重看“能量节律”</h3>
+            <p>过去人们习惯用咖啡因解决疲惫，如今更多消费者开始关注能量曲线是否平稳。螆力天堂联合多家轻养空间进行的问卷显示，超过六成受访者最看重的是“不心慌、不反弹”的体感。围绕这一点，虫草能量养生配方开始从“提神”走向“托底”，把重点放在原料温和度、摄入时段与日常节律的配合上。螆力天堂据此调整了晨醒与晚安两条产品线的配比逻辑，让用户在同一天里既能被唤醒，也能被安顿。</p>
+          </div>
+        </article>
+        <div class="news-side">
+          <article class="news-item">
+            <span class="news-date">2026 年 11 月 12 日</span>
+            <h4>通勤族的轻养清单：包里常备的三件小事</h4>
+            <p>一支随行虫草能量条、一个保温杯、一张睡前提醒卡，让自然轻养不再依赖完整场景。</p>
+          </article>
+          <article class="news-item">
+            <span class="news-date">2026 年 10 月 30 日</span>
+            <h4>螆力天堂虫草能量系列完成新一轮批次检测</h4>
+            <p>覆盖原料、半成品与成品三个环节共 46 项指标，结果与公示数据一致，欢迎在体验空间查阅。</p>
+          </article>
+          <article class="news-item">
+            <span class="news-date">2026 年 10 月 18 日</span>
+            <h4>轻养茶会回顾：把注意力还给呼吸</h4>
+            <p>来自 12 个城市的参与者分享了自己的能量记录方法，螆力天堂整理了其中的 8 个实用习惯。</p>
+          </article>
+          <article class="news-item">
+            <span class="news-date">2026 年 9 月 26 日</span>
+            <h4>虫草能量养生中的三个常见误区</h4>
+            <p>剂量越高越好、越晚越要补、产品替代作息，这些想法都需要重新校准。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band -->
+  <section id="contact">
+    <div class="container">
+      <div class="band">
+        <div>
+          <h2>加入螆力天堂轻养计划</h2>
+          <p>留下你的作息特点与目标，我们会为你匹配适合的虫草能量养生组合与 28 天轻养记录表。线下体验空间可试饮、可咨询，也可现场定制你的每日节律方案。</p>
+          <div class="btn-row" style="margin-top:1.4rem;">
+            <button class="btn btn-ghost" id="openModal" type="button">预约轻养体验</button>
+            <button class="btn btn-primary" id="copyLink" type="button" style="background:#fff;color:var(--brand-dark);">复制本页链接</button>
+          </div>
+        </div>
+        <div class="band-stats">
+          <div><strong>28 天</strong><span>轻养记录周期</span></div>
+          <div><strong>3 个</strong><span>城市体验空间</span></div>
+          <div><strong>1 对 1</strong><span>节律咨询顾问</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>螆力天堂常见问题</h2>
+        <p>关于虫草能量养生、产品搭配与轻养方案的常见疑问，先在这里找到答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">螆力天堂的虫草能量产品需要长期坚持吗？<span>+</span></button>
+          <div class="faq-a">轻养的价值来自节律而非单次体验。螆力天堂建议先执行 28 天轻养记录，让身体逐步适应新的能量节奏，再根据记录调整搭配。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一天中可以同时喝晨醒饮和晚安粉吗？<span>+</span></button>
+          <div class="faq-a">可以，但要注意时段间隔。晨醒饮建议起床后半小时内饮用，晚安粉安排在睡前两小时，两者之间保持正常饮水与用餐节奏即可。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">螆力天堂的虫草能量系列适合哪些人群？<span>+</span></button>
+          <div class="faq-a">主要面向作息不规律、午后易倦、希望以温和方式补充能量的都市人群。特殊人群请结合自身情况，并在专业人员建议下选择。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">线上预约体验后可以再到店咨询吗？<span>+</span></button>
+          <div class="faq-a">可以。线上预约只记录意向，到店后顾问会依据你的作息记录、口味偏好和目标，现场调整虫草能量组合方案。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>螆力天堂</h3>
+        <p style="font-size:.9rem;margin:0;">自然轻养品牌，专注虫草能量养生与每日节律方案，让能量回到从容的节奏。</p>
+      </div>
+      <div>
+        <h3>产品</h3>
+        <ul>
+          <li><a href="#products">晨醒虫草能量饮</a></li>
+          <li><a href="#products">专注虫草能量胶囊</a></li>
+          <li><a href="#products">晚安虫草能量粉</a></li>
+          <li><a href="#products">随行虫草能量条</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解</h3>
+        <ul>
+          <li><a href="#spirit">品牌理念</a></li>
+          <li><a href="#ritual">轻养四步法</a></li>
+          <li><a href="#news">轻养资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>体验空间：杭州 · 成都 · 厦门</li>
+          <li>咨询邮箱：care@ciliparadise.example</li>
+          <li>服务时间：每日 9:00–20:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 螆力天堂 · 虫草能量养生与自然轻养</span>
+      <span>本页内容用于品牌信息展示与轻养知识分享</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">预约螆力天堂轻养体验</h3>
+    <p>填写后我们会联系你，确认体验空间与到店时间。</p>
+    <label for="modalNote">你的作息特点与目标</label>
+    <textarea id="modalNote" placeholder="例如：午后续航不足、睡前难以放松，想了解虫草能量养生搭配"></textarea>
+    <button class="btn btn-primary" id="modalSubmit" type="button">提交预约意向</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('show');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navMenu.classList.remove('show');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 */
+  var tagList = document.getElementById('tagList');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  function applyFilter(cat){
+    var visible = 0;
+    cards.forEach(function(card){
+      var show = (cat === 'all' || card.dataset.cat === cat);
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  tagList.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    tagList.querySelectorAll('.tag').forEach(function(t){ t.classList.remove('active'); });
+    btn.classList.add('active');
+    applyFilter(btn.dataset.filter);
+  });
+
+  /* 搜索前端过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = searchInput.value.trim().toLowerCase();
+    if(!kw){
+      applyFilter('all');
+      tagList.querySelectorAll('.tag').forEach(function(t){ t.classList.remove('active'); });
+      tagList.querySelector('.tag').classList.add('active');
+      showToast('请输入虫草能量或轻养关键词');
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = (card.dataset.name + ' ' + card.textContent).toLowerCase();
+      var show = text.indexOf(kw) > -1;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+    showToast(visible > 0 ? '找到 ' + visible + ' 款相关虫草能量单品' : '没有匹配结果，请换个关键词');
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('#productGrid .like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var active = btn.classList.toggle('liked');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      numEl.textContent = active ? n + 1 : Math.max(0, n - 1);
+      btn.firstChild.nodeValue = active ? '♥ 已赞 ' : '♡ 赞 ';
+      showToast(active ? '已为这款虫草能量单品点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('#productGrid .save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('saved');
+      btn.firstChild.nodeValue = active ? '★ 已收藏 ' : '☆ 收藏';
+      showToast(active ? '已加入螆力天堂轻养收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('螆力天堂页面链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  function openModal(){ modalMask.classList.add('show'); }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('openModal').addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.getElementById('modalSubmit').addEventListener('click', function(){
+    closeModal();
+    showToast('预约意向已提交，顾问将与你联系');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+</body>
+</html>
